@@ -13,6 +13,7 @@ const CharCounter = () => {
         <p>{text.length}</p>
     </div>
   )
+  
 }
 
 export default CharCounter
