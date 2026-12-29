@@ -2,7 +2,8 @@
 // import Product from "./components/product";
 // import SetState from "./components/setstate";
 
-import UseRef2_Stopwatch from "./components/useref_stopwatch";
+import UseEffect2 from "./components/useEffect2";
+// import UseRef2_Stopwatch from "./components/useref_stopwatch";
 
 // import CharCounter from "./components/character_counter";
 // import LikeButton from "./components/like_button";
@@ -23,7 +24,8 @@ function App() {
       {/* <CharCounter></CharCounter> */}
       {/* <LikeButton></LikeButton> */}
       {/* <Useref></Useref> */}
-      <UseRef2_Stopwatch></UseRef2_Stopwatch>
+      {/* <UseRef2_Stopwatch></UseRef2_Stopwatch> */}
+      <UseEffect2></UseEffect2>
     </>
   );
 }
